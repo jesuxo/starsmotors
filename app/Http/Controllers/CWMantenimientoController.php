@@ -102,6 +102,11 @@ class CWMantenimientoController extends Controller
             ->where('fk_vehiculo', $vehiculo_id)
             ->firstOrFail();
 
+        // Generar token si no existe
+        if (!$mantenimiento->token_cliente) {
+            $mantenimiento->generarTokenCliente();
+        }
+
         return view('mantenimientosshow', compact('mantenimiento'));
     }
 
