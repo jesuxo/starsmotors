@@ -671,14 +671,14 @@
                     <i class="bi bi-tiktok"></i>
                     <div>
                         TikTok
-                        <small>+58 424-748-7469</small>
+                        <small>@starsmotors</small>
                     </div>
                 </a>
                 <a href="https://www.facebook.com/STARSMOTORSVE/?ref=_xav_ig_profile_page_web" class="contact-btn btn-web">
                     <i class="ri-global-line"></i>
                     <div>
                         Facebook
-                        <small>https://www.facebook.com/STARSMOTORSVE</small>
+                        <small>@STARSMOTORSVE</small>
                     </div>
                 </a>
                 <a href="https://www.instagram.com/starsmotorsve" class="contact-btn btn-mail">
