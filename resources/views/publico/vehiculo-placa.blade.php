@@ -47,7 +47,7 @@
         /* ============ HERO ============ */
         .hero {
             position: relative;
-            background: linear-gradient(135deg, #0c0c10 0%, #060a0e 55%, #4d5661 100%);
+            background: linear-gradient(135deg, #0c0c10 0%, #060a0e 55%, #6a6a6a 100%);
             color: #fff;
             overflow: hidden;
             isolation: isolate;
