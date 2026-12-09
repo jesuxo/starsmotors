@@ -646,7 +646,7 @@
         </div>
         <div class="surface-body">
             <div class="contact-grid">
-                <a href="https://wa.me/584247487469" target="_blank" class="contact-btn btn-wa">
+                <a href="https://wa.me/584247329670" target="_blank" class="contact-btn btn-wa">
                     <i class="ri-whatsapp-line"></i>
                     <div>
                         WhatsApp
@@ -660,32 +660,32 @@
                         <small>@startmotors</small>
                     </div>
                 </a>
-                <a href="https://maps.app.goo.gl/" target="_blank" class="contact-btn btn-ub">
+                <a href="https://www.google.com/maps/place/STARS+MOTORS/@7.7691361,-72.2358138,17z/data=!3m1!4b1!4m6!3m5!1s0x8e666d7feba1142f:0xf6bf36dd8f94bb4f!8m2!3d7.7691361!4d-72.2358138!16s%2Fg%2F11pcv8glh1?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="contact-btn btn-ub">
                     <i class="ri-map-pin-2-line"></i>
                     <div>
                         Ubicación
                         <small>Ver en el mapa</small>
                     </div>
                 </a>
-                <a href="tel:+584247487469" class="contact-btn btn-tel">
-                    <i class="ri-phone-line"></i>
+                <a href="https://www.tiktok.com/@starsmotors" class="contact-btn btn-tel">
+                    <i class="bi bi-tiktok"></i>
                     <div>
-                        Llamar
+                        TikTok
                         <small>+58 424-748-7469</small>
                     </div>
                 </a>
-                <a href="https://starsmotors.com.ve/" class="contact-btn btn-web">
+                <a href="https://www.facebook.com/STARSMOTORSVE/?ref=_xav_ig_profile_page_web" class="contact-btn btn-web">
                     <i class="ri-global-line"></i>
                     <div>
-                        Sitio web
-                        <small>starsmotors.com.ve</small>
+                        Facebook
+                        <small>https://www.facebook.com/STARSMOTORSVE</small>
                     </div>
                 </a>
-                <a href="mailto:contacto@starsmotors.com.ve" class="contact-btn btn-mail">
-                    <i class="ri-mail-line"></i>
+                <a href="https://www.instagram.com/starsmotorsve" class="contact-btn btn-mail">
+                    <i class="bi bi-instagram"></i>
                     <div>
-                        Email
-                        <small>contacto@starsmotors.com.ve</small>
+                        Instagram
+                        <small>@starsmotorsve</small>
                     </div>
                 </a>
             </div>
@@ -892,7 +892,7 @@
         <p style="margin:0;">Servicio automotriz de confianza</p>
         <div class="social">
             <a href="https://www.instagram.com/startmotors" target="_blank" title="Instagram"><i class="ri-instagram-line"></i></a>
-            <a href="https://wa.me/584247487469" target="_blank" title="WhatsApp"><i class="ri-whatsapp-line"></i></a>
+            <a href="https://wa.me/584247329670" target="_blank" title="WhatsApp"><i class="ri-whatsapp-line"></i></a>
             <a href="https://starsmotors.com.ve/" target="_blank" title="Web"><i class="ri-global-line"></i></a>
         </div>
         <small>© {{ date('Y') }} Stars Motors · Todos los derechos reservados</small>
