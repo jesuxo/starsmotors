@@ -210,4 +210,51 @@ class ClienteMantenimientoController extends Controller
             'respuesta_procesada' => $confirmar ? 'si' : 'no'
         ])->with('success', '¡Gracias por confirmar!');
     }
+
+    /**
+     * Vista pública por placa — usada por los llaveros NFC
+     * URL: /placa/AB818HS
+     */
+    public function verPorPlaca($placa)
+    {
+        // Normalizar la placa
+        $placa = strtoupper(trim(str_replace(' ', '', $placa)));
+
+        // Buscar vehículo por identificación (placa)
+        $vehiculo = CWVehiculo::with(['cliente', 'tipo'])
+            ->where('identificacion', $placa)
+            ->first();
+
+        if (!$vehiculo) {
+            abort(404, 'Vehículo no encontrado');
+        }
+
+        // Mantenimientos del vehículo (con productos, tipos, fotos, vendedor)
+        $mantenimientos = CWMantenimiento::with([
+            'productos',
+            'tipos',
+            'fotos',
+            'vendedor',
+        ])
+            ->where('fk_vehiculo', $vehiculo->id)
+            ->orderBy('fecha_mantenimiento', 'desc')
+            ->orderBy('hora_mantenimiento', 'desc')
+            ->get();
+
+        // Otros vehículos del mismo cliente
+        $otrosVehiculos = CWVehiculo::with('tipo')
+            ->where('codclie', $vehiculo->codclie)
+            ->where('id', '!=', $vehiculo->id)
+            ->get();
+
+        // Datos del cliente
+        $cliente = $vehiculo->cliente;
+
+        return view('publico.vehiculo-placa', compact(
+            'vehiculo',
+            'mantenimientos',
+            'otrosVehiculos',
+            'cliente'
+        ));
+    }
 }

@@ -54,6 +54,25 @@
                     </div>
                 </div>
 
+                <div class="row mt-3">
+                    <div class="col-12">
+                        <div class="alert alert-info d-flex justify-content-between align-items-center flex-wrap gap-2 mb-0">
+                            <div>
+                                <i class="ri-nfc-line"></i>
+                                <strong>Enlace NFC del vehículo:</strong>
+                                <code id="urlNfcVehiculo" style="user-select: all; cursor: pointer;">
+                                    {{ route('cliente.vehiculo.placa', $vehiculo->identificacion) }}
+                                </code>
+                            </div>
+                            <button type="button"
+                                    class="btn btn-sm btn-info"
+                                    onclick="copiarUrlNfc()">
+                                <i class="ri-file-copy-line"></i> Copiar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
                 @if($vehiculo->observaciones)
                     <div class="row mt-3">
                         <div class="col-12">

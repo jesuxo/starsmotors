@@ -341,13 +341,24 @@
                                     </a>
                                 </li>
                             </ul>
-                            <div class="flex-shrink-0">
-                                <a href="javascript:;" class="btn btn-warning btn-sm me-2" onclick="editarVehiculo({{ $vehiculo->id }})">
+                            <div class="flex-shrink-0 d-flex flex-wrap gap-2">
+                                <a href="javascript:;" class="btn btn-warning btn-sm" onclick="editarVehiculo({{ $vehiculo->id }})">
                                     <i class="ri-edit-line"></i> Editar
                                 </a>
                                 <a href="{{ route('mantenimiento.rapido') }}?placa={{ urlencode($vehiculo->identificacion) }}"
                                    class="btn btn-success btn-sm">
                                     <i class="ri-add-line"></i> Nuevo Mantenimiento
+                                </a>
+                                <button type="button"
+                                        class="btn btn-info btn-sm"
+                                        id="btnCopiarNfcAdmin"
+                                        data-url="{{ route('cliente.vehiculo.placa', $vehiculo->identificacion) }}">
+                                    <i class="ri-nfc-line"></i> Copiar enlace NFC
+                                </button>
+                                <a href="{{ route('cliente.vehiculo.placa', $vehiculo->identificacion) }}"
+                                   target="_blank"
+                                   class="btn btn-outline-info btn-sm">
+                                    <i class="ri-external-link-line"></i> Ver página pública
                                 </a>
                             </div>
                         </div>
@@ -424,6 +435,77 @@
                 });
             }
         });
+
+        {{-- Copiar enlace NFC --}}
+
+        function copiarAlPortapapeles(texto) {
+            if (navigator.clipboard && window.isSecureContext) {
+                return navigator.clipboard.writeText(texto);
+            }
+            // Fallback para HTTP o navegadores viejos
+            return new Promise(function (resolve, reject) {
+                try {
+                    var ta = document.createElement('textarea');
+                    ta.value = texto;
+                    ta.style.position = 'fixed';
+                    ta.style.opacity = '0';
+                    document.body.appendChild(ta);
+                    ta.select();
+                    document.execCommand('copy');
+                    document.body.removeChild(ta);
+                    resolve();
+                } catch (e) {
+                    reject(e);
+                }
+            });
+        }
+
+        function mostrarToastNfc(mensaje, tipo) {
+            tipo = tipo || 'success';
+            var id = 'toastNfcAdmin';
+            var $existing = $('#' + id);
+            if ($existing.length) { $existing.remove(); }
+
+            var html =
+                '<div id="' + id + '" class="toast align-items-center text-bg-' + tipo + ' border-0 position-fixed" ' +
+                'style="bottom: 20px; right: 20px; z-index: 10000;" role="alert">' +
+                '<div class="d-flex">' +
+                '<div class="toast-body">' + mensaje + '</div>' +
+                '<button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>' +
+                '</div></div>';
+
+            $('body').append(html);
+            var el = document.getElementById(id);
+            var t = new bootstrap.Toast(el, { delay: 2500 });
+            t.show();
+            el.addEventListener('hidden.bs.toast', function () { el.remove(); });
+        }
+
+        // Opción A: botón en la barra superior
+        $(document).on('click', '#btnCopiarNfcAdmin', function () {
+            var url = $(this).data('url');
+            copiarAlPortapapeles(url)
+                .then(function () {
+                    mostrarToastNfc('<i class="ri-check-double-line"></i> Enlace NFC copiado', 'success');
+                })
+                .catch(function () {
+                    window.prompt('Copia manualmente este enlace:', url);
+                });
+        });
+
+        // Opción B: botón dentro de la pestaña de información
+        function copiarUrlNfc() {
+            var el = document.getElementById('urlNfcVehiculo');
+            if (!el) return;
+            var url = el.textContent.trim();
+            copiarAlPortapapeles(url)
+                .then(function () {
+                    mostrarToastNfc('<i class="ri-check-double-line"></i> Enlace NFC copiado', 'success');
+                })
+                .catch(function () {
+                    window.prompt('Copia manualmente este enlace:', url);
+                });
+        }
 
         function seleccionarVehiculo(id) {
             $('#loadingOverlay').fadeIn();

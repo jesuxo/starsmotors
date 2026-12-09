@@ -355,6 +355,11 @@ Route::middleware(['auth'])->group(function () {
 Route::get('/m/{token}', [App\Http\Controllers\ClienteMantenimientoController::class, 'verMantenimiento'])
     ->name('cliente.mantenimiento.ver');
 
+// Página pública por placa (para llaveros NFC)
+Route::get('/placa/{placa}', [App\Http\Controllers\ClienteMantenimientoController::class, 'verPorPlaca'])
+    ->name('cliente.vehiculo.placa')
+    ->where('placa', '[A-Za-z0-9\-]+');
+
 Route::get('/cliente/mantenimiento/{token}/confirmar', [\App\Http\Controllers\ClienteMantenimientoController::class, 'confirmarVista'])
     ->name('cliente.mantenimiento.confirmar-vista');
 
