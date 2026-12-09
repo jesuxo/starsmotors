@@ -578,11 +578,7 @@
     <div class="container">
         <div class="topbar">
             <div class="brand-logo">
-                <i class="ri-steering-2-line"></i>
-                <div>
-                    STARS MOTORS
-                    <small>SERVICIO AUTOMOTRIZ</small>
-                </div>
+                <img src="https://starsmotors.com.ve/img/logopng.png" width="100%">
             </div>
             <a href="https://starsmotors.com.ve/" class="btn btn-outline-light">
                 <i class="ri-arrow-left-line"></i> Volver al sitio
