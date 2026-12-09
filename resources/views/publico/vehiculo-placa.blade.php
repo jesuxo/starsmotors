@@ -660,13 +660,6 @@
                         <small>@startmotors</small>
                     </div>
                 </a>
-                <a href="https://www.google.com/maps/place/STARS+MOTORS/@7.7691361,-72.2358138,17z/data=!3m1!4b1!4m6!3m5!1s0x8e666d7feba1142f:0xf6bf36dd8f94bb4f!8m2!3d7.7691361!4d-72.2358138!16s%2Fg%2F11pcv8glh1?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="contact-btn btn-ub">
-                    <i class="ri-map-pin-2-line"></i>
-                    <div>
-                        Ubicación
-                        <small>Ver en el mapa</small>
-                    </div>
-                </a>
                 <a href="https://www.tiktok.com/@starsmotors" class="contact-btn btn-tel">
                     <i class="bi bi-tiktok"></i>
                     <div>
@@ -674,18 +667,25 @@
                         <small>@starsmotors</small>
                     </div>
                 </a>
-                <a href="https://www.facebook.com/STARSMOTORSVE/?ref=_xav_ig_profile_page_web" class="contact-btn btn-web">
+                <a href="https://www.facebook.com/STARSMOTORSVE" class="contact-btn btn-web">
                     <i class="ri-global-line"></i>
                     <div>
                         Facebook
                         <small>@STARSMOTORSVE</small>
                     </div>
                 </a>
-                <a href="https://www.instagram.com/starsmotorsve" class="contact-btn btn-mail">
-                    <i class="bi bi-instagram"></i>
+                <a href="https://www.google.com/maps/place/STARS+MOTORS/@7.7691361,-72.2358138,17z/data=!3m1!4b1!4m6!3m5!1s0x8e666d7feba1142f:0xf6bf36dd8f94bb4f!8m2!3d7.7691361!4d-72.2358138!16s%2Fg%2F11pcv8glh1?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="contact-btn btn-ub">
+                    <i class="ri-map-pin-2-line"></i>
                     <div>
-                        Instagram
-                        <small>@starsmotorsve</small>
+                        Ubicación
+                        <small>Ver en el mapa</small>
+                    </div>
+                </a>
+                <a href="tel:+584247329670" class="contact-btn btn-tel">
+                    <i class="ri-phone-line"></i>
+                    <div>
+                        Llamar
+                        <small>+58 0424-732 96 70</small>
                     </div>
                 </a>
             </div>
