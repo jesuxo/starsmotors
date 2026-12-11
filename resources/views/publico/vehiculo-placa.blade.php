@@ -590,6 +590,29 @@
             gap: 10px;
             margin-bottom: 14px;
         }
+
+        /* Celda que ocupa 2 columnas (ej. propietario) */
+        .info-cell-wide {
+            grid-column: span 2;
+        }
+
+        /* En móvil: forzar 2 columnas y que el propietario abarque las 2 */
+        @media (max-width: 560px) {
+            .info-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 8px;
+            }
+            .info-cell-wide {
+                grid-column: 1 / -1; /* 1 a la última columna = todo el ancho */
+            }
+            .info-cell {
+                padding: 8px 10px;
+            }
+            .info-cell strong {
+                font-size: .82rem;
+                word-break: break-word;
+            }
+        }
     </style>
 </head>
 <body>
@@ -717,7 +740,7 @@
                 </div>
 
                 @if($cliente)
-                    <div class="info-cell">
+                    <div class="info-cell info-cell-wide">
                         <small>Propietario</small>
                         <strong>{{ $cliente->descrip }}</strong>
                     </div>
