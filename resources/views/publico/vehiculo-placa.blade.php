@@ -627,7 +627,7 @@
                 <img src="https://starsmotors.com.ve/img/logopng.png" width="100%">
             </div>
             <a href="https://starsmotors.com.ve/" class="btn btn-outline-light">
-                <i class="ri-arrow-left-line"></i> Volver al sitio
+                <i class="ri-arrow-left-line"></i> starsmotors.com.ve
             </a>
         </div>
 
