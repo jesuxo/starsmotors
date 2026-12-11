@@ -879,7 +879,7 @@
 <footer class="footer">
     <div class="container">
         <div class="logo-footer">
-            <i class="ri-steering-2-line"></i> STARS MOTORS
+            <img src="https://starsmotors.com.ve/img/logopng.png" width="100%">
         </div>
         <p style="margin:0;">Servicio automotriz de confianza</p>
         <div class="social">
