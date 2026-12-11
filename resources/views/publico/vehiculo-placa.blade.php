@@ -814,7 +814,7 @@
                                                 <small style="color:var(--muted);"> · Ref {{ $p->referencia }}</small>
                                             @endif
                                         </div>
-                                        <span class="qty">× {{ ($p->cantidad + 0) }}</span>
+                                        <span class="qty">×{{($p->cantidad + 0)}}</span>
                                     </li>
                                 @endforeach
                             </ul>
