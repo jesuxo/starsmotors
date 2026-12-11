@@ -714,7 +714,7 @@
                 </div>
 
                 @if($cliente)
-                    <div class="col-xl-6 col-md-3">
+                    <div class="info-cell col-xl-6 col-md-3">
                         <small>Propietario</small>
                         <strong>{{ $cliente->descrip }}</strong>
                     </div>
