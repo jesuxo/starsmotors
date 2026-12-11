@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ $vehiculo->marca }} {{ $vehiculo->modelo }} · {{ $vehiculo->identificacion }} | Stars Motors</title>
     <meta name="description" content="Historial de mantenimiento de {{ $vehiculo->marca }} {{ $vehiculo->modelo }} placa {{ $vehiculo->identificacion }} en Stars Motors.">
-    <meta name="theme-color" content="#0a2540">
+    <meta name="theme-color" content="#000000">
 
     <!-- Fuentes e iconos -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,17 +16,21 @@
 
     <style>
         :root {
-            --brand: #0a2540;         /* azul oscuro corporativo */
-            --brand-2: #0072c5;       /* azul Stars Motors */
-            --brand-3: #00a3e0;       /* azul claro acento */
-            --ink: #1a2332;
-            --muted: #6b7a8f;
-            --bg: #f4f6fa;
-            --line: #e3e8ef;
+            --brand: #0a2540;
+            --brand-2: #0072c5;
+            --brand-3: #00a3e0;
+            --brand-red: #c8102e;
+            --ink: #eaeef4;
+            --muted: #8a97a8;
+            --bg: #000000;
+            --surface: #0d0f12;
+            --surface-2: #14171c;
+            --line: #232830;
+            --line-soft: #1a1e24;
             --radius: 16px;
-            --shadow-sm: 0 2px 8px rgba(10,37,64,.06);
-            --shadow-md: 0 8px 24px rgba(10,37,64,.10);
-            --shadow-lg: 0 20px 50px rgba(10,37,64,.18);
+            --shadow-sm: 0 2px 8px rgba(0,0,0,.4);
+            --shadow-md: 0 8px 24px rgba(0,0,0,.55);
+            --shadow-lg: 0 20px 50px rgba(0,0,0,.75);
         }
 
         * { box-sizing: border-box; }
@@ -47,7 +51,7 @@
         /* ============ HERO ============ */
         .hero {
             position: relative;
-            background: linear-gradient(135deg, #0c0c10 0%, #060a0e 55%, #6a6a6a 100%);
+            background: linear-gradient(135deg, #000000 0%, #060a0e 55%, #0a0f16 100%);
             color: #fff;
             overflow: hidden;
             isolation: isolate;
@@ -56,16 +60,16 @@
             content: "";
             position: absolute; inset: 0;
             background:
-                radial-gradient(ellipse at top right, rgba(0,163,224,.35), transparent 55%),
-                radial-gradient(ellipse at bottom left, rgba(0,114,197,.35), transparent 50%);
+                radial-gradient(ellipse at top right, rgba(0,163,224,.18), transparent 55%),
+                radial-gradient(ellipse at bottom left, rgba(200,16,46,.15), transparent 50%);
             z-index: -1;
         }
         .hero::after {
             content: "";
             position: absolute; inset: 0;
             background-image:
-                linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px);
+                linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
             background-size: 44px 44px;
             z-index: -1;
             mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
@@ -74,7 +78,7 @@
         .topbar {
             display: flex; align-items: center; justify-content: space-between;
             padding: 22px 0;
-            border-bottom: 1px solid rgba(255,255,255,.12);
+            border-bottom: 1px solid rgba(255,255,255,.08);
         }
         .brand-logo {
             display: flex; align-items: center; gap: 12px;
@@ -98,6 +102,12 @@
             font-weight: 600;
             font-size: .85rem;
             border-width: 1.5px;
+            border-color: rgba(255,255,255,.25);
+            color: #fff;
+        }
+        .topbar .btn-outline-light:hover {
+            background: var(--brand-red);
+            border-color: var(--brand-red);
         }
 
         .hero-main {
@@ -108,8 +118,8 @@
             display: inline-flex;
             align-items: center;
             gap: 10px;
-            background: rgba(255,255,255,.08);
-            border: 1px solid rgba(255,255,255,.25);
+            background: rgba(255,255,255,.05);
+            border: 1px solid rgba(255,255,255,.15);
             padding: 8px 18px;
             border-radius: 999px;
             font-size: .78rem;
@@ -131,7 +141,7 @@
 
         .hero-subtitle {
             font-size: 1rem;
-            opacity: .75;
+            color: var(--muted);
             max-width: 520px;
             margin: 0 auto 30px;
             font-weight: 400;
@@ -142,11 +152,12 @@
             display: inline-flex;
             align-items: center;
             gap: 18px;
-            background: #fff;
+            background: var(--surface-2);
             color: var(--ink);
             padding: 18px 28px;
             border-radius: var(--radius);
             box-shadow: var(--shadow-lg);
+            border: 1px solid var(--line);
             margin-bottom: 36px;
         }
         .plate-icon {
@@ -170,7 +181,7 @@
             font-family: 'Montserrat', sans-serif;
             font-size: 1.8rem;
             letter-spacing: 3px;
-            color: var(--brand);
+            color: #fff;
             line-height: 1;
         }
 
@@ -179,8 +190,8 @@
         }
         .meta-pill {
             display: inline-flex; align-items: center; gap: 8px;
-            background: rgba(255,255,255,.1);
-            border: 1px solid rgba(255,255,255,.18);
+            background: rgba(255,255,255,.06);
+            border: 1px solid rgba(255,255,255,.12);
             padding: 8px 16px;
             border-radius: 999px;
             font-size: .85rem;
@@ -199,7 +210,7 @@
         }
 
         .surface {
-            background: #fff;
+            background: var(--surface);
             border-radius: var(--radius);
             box-shadow: var(--shadow-md);
             overflow: hidden;
@@ -213,7 +224,7 @@
             gap: 12px;
             padding: 20px 26px;
             border-bottom: 1px solid var(--line);
-            background: linear-gradient(180deg, #fafcff, #fff);
+            background: linear-gradient(180deg, #14171c, #0d0f12);
         }
         .surface-header h3 {
             margin: 0;
@@ -221,7 +232,7 @@
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 1.5px;
-            color: var(--brand);
+            color: #fff;
         }
         .surface-header .icon-badge {
             width: 36px; height: 36px;
@@ -230,12 +241,12 @@
             color: #fff;
             display: grid; place-items: center;
             font-size: 1.1rem;
-            box-shadow: 0 4px 12px rgba(0,114,197,.3);
+            box-shadow: 0 4px 12px rgba(0,114,197,.35);
         }
         .surface-header .counter {
             margin-left: auto;
-            background: #eaf4ff;
-            color: var(--brand-2);
+            background: rgba(0,163,224,.15);
+            color: var(--brand-3);
             padding: 4px 12px;
             border-radius: 999px;
             font-size: .75rem;
@@ -269,7 +280,7 @@
             transform: translateY(-2px);
             box-shadow: var(--shadow-md);
             color: #fff;
-            filter: brightness(1.05);
+            filter: brightness(1.1);
         }
         .contact-btn i { font-size: 1.35rem; }
         .contact-btn small { display: block; font-weight: 400; font-size: .72rem; opacity: .85; margin-top: 1px; letter-spacing: 1px; }
@@ -304,7 +315,7 @@
             font-family: 'Montserrat', sans-serif;
             font-weight: 700;
             font-size: .95rem;
-            color: var(--brand);
+            color: #fff;
         }
         .mant-date .dot {
             width: 10px; height: 10px;
@@ -327,8 +338,8 @@
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            background: #eaf4ff;
-            color: var(--brand-2);
+            background: rgba(0,163,224,.15);
+            color: var(--brand-3);
             padding: 6px 14px;
             border-radius: 999px;
             font-size: .78rem;
@@ -340,9 +351,9 @@
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            background: linear-gradient(135deg, #eaf4ff, #d6eaff);
-            color: var(--brand-2);
-            border: 1px solid #c9e0ff;
+            background: rgba(0,114,197,.12);
+            color: #7fd3ff;
+            border: 1px solid rgba(0,114,197,.3);
             padding: 6px 12px;
             border-radius: 8px;
             font-size: .8rem;
@@ -351,7 +362,7 @@
         .service-chip i { font-size: .85rem; }
 
         .products-box {
-            background: #f8fafd;
+            background: var(--surface-2);
             border: 1px solid var(--line);
             border-radius: 12px;
             padding: 14px 16px;
@@ -375,11 +386,11 @@
             align-items: center;
             padding: 6px 0;
             font-size: .86rem;
-            border-bottom: 1px dashed #e8eef5;
+            border-bottom: 1px dashed var(--line-soft);
         }
         .products-box li:last-child { border-bottom: none; }
         .products-box li .qty {
-            background: var(--brand);
+            background: var(--brand-red);
             color: #fff;
             padding: 2px 10px;
             border-radius: 999px;
@@ -394,7 +405,7 @@
             margin-bottom: 14px;
         }
         .info-cell {
-            background: #f8fafd;
+            background: var(--surface-2);
             border: 1px solid var(--line);
             border-radius: 10px;
             padding: 10px 14px;
@@ -432,11 +443,11 @@
         }
         .foto-item:hover img { transform: scale(1.08); }
         .foto-item::after {
-            content: "\eb97"; /* remix zoom icon code fallback */
+            content: "\eb97";
             font-family: 'remixicon';
             position: absolute; inset: 0;
             display: grid; place-items: center;
-            background: rgba(10,37,64,.55);
+            background: rgba(0,0,0,.65);
             color: #fff;
             font-size: 1.5rem;
             opacity: 0;
@@ -456,10 +467,11 @@
             color: var(--ink);
             transition: all .18s;
             margin-bottom: 10px;
+            background: var(--surface-2);
         }
         .other-veh:hover {
             border-color: var(--brand-2);
-            background: #f5faff;
+            background: #161b22;
             transform: translateX(4px);
             color: var(--ink);
             box-shadow: var(--shadow-sm);
@@ -468,8 +480,8 @@
         .other-veh .veh-ico {
             width: 46px; height: 46px;
             border-radius: 12px;
-            background: linear-gradient(135deg, #eaf4ff, #d6eaff);
-            color: var(--brand-2);
+            background: rgba(0,114,197,.15);
+            color: var(--brand-3);
             display: grid; place-items: center;
             font-size: 1.3rem;
             flex-shrink: 0;
@@ -480,6 +492,7 @@
             font-family: 'Montserrat', sans-serif;
             font-weight: 700;
             font-size: .95rem;
+            color: #fff;
         }
         .other-veh .veh-data small { color: var(--muted); font-size: .8rem; }
         .other-veh .arrow { color: var(--muted); font-size: 1.2rem; }
@@ -494,26 +507,27 @@
             width: 80px; height: 80px;
             margin: 0 auto 16px;
             border-radius: 50%;
-            background: #eaf4ff;
-            color: var(--brand-2);
+            background: rgba(0,114,197,.12);
+            color: var(--brand-3);
             display: grid; place-items: center;
             font-size: 2rem;
         }
         .empty-state h5 {
             font-family: 'Montserrat', sans-serif;
             font-weight: 700;
-            color: var(--ink);
+            color: #fff;
             margin-bottom: 6px;
         }
 
         /* Footer */
         .footer {
-            background: var(--brand);
-            color: rgba(255,255,255,.7);
+            background: #000;
+            color: var(--muted);
             padding: 40px 0 30px;
             margin-top: 40px;
             text-align: center;
             font-size: .85rem;
+            border-top: 1px solid var(--line);
         }
         .footer .logo-footer {
             font-family: 'Montserrat', sans-serif;
@@ -531,14 +545,14 @@
         .footer .social a {
             width: 40px; height: 40px;
             border-radius: 50%;
-            background: rgba(255,255,255,.08);
+            background: rgba(255,255,255,.06);
             color: #fff;
             display: grid; place-items: center;
             text-decoration: none;
             font-size: 1.1rem;
             transition: background .2s;
         }
-        .footer .social a:hover { background: var(--brand-3); }
+        .footer .social a:hover { background: var(--brand-red); }
 
         /* Toast */
         .toast-container { z-index: 99999; }
@@ -546,7 +560,7 @@
         /* Lightbox */
         .lightbox {
             position: fixed; inset: 0;
-            background: rgba(10,37,64,.94);
+            background: rgba(0,0,0,.96);
             display: none;
             align-items: center;
             justify-content: center;
@@ -558,13 +572,13 @@
             max-width: 95%;
             max-height: 90vh;
             border-radius: 12px;
-            box-shadow: 0 20px 60px rgba(0,0,0,.5);
+            box-shadow: 0 20px 60px rgba(0,0,0,.8);
         }
         .lightbox .close-lb {
             position: absolute; top: 24px; right: 30px;
             color: #fff; font-size: 2.5rem;
             cursor: pointer; line-height: 1;
-            background: rgba(255,255,255,.12);
+            background: rgba(255,255,255,.1);
             width: 44px; height: 44px;
             border-radius: 50%;
             display: grid; place-items: center;
@@ -644,45 +658,27 @@
             <div class="contact-grid">
                 <a href="https://wa.me/584247329670" target="_blank" class="contact-btn btn-wa">
                     <i class="ri-whatsapp-line"></i>
-                    <div>
-                        WhatsApp
-                        <small>Respuesta inmediata</small>
-                    </div>
+                    <div>WhatsApp<small>Respuesta inmediata</small></div>
                 </a>
                 <a href="https://www.instagram.com/startmotors" target="_blank" class="contact-btn btn-ig">
                     <i class="ri-instagram-line"></i>
-                    <div>
-                        Instagram
-                        <small>@startmotors</small>
-                    </div>
+                    <div>Instagram<small>@startmotors</small></div>
                 </a>
                 <a href="https://www.tiktok.com/@starsmotors" class="contact-btn btn-tel">
                     <i class="bi bi-tiktok"></i>
-                    <div>
-                        TikTok
-                        <small>@starsmotors</small>
-                    </div>
+                    <div>TikTok<small>@starsmotors</small></div>
                 </a>
                 <a href="https://www.facebook.com/STARSMOTORSVE" class="contact-btn btn-web">
                     <i class="ri-global-line"></i>
-                    <div>
-                        Facebook
-                        <small>@STARSMOTORSVE</small>
-                    </div>
+                    <div>Facebook<small>@STARSMOTORSVE</small></div>
                 </a>
                 <a href="https://www.google.com/maps/place/STARS+MOTORS/@7.7691361,-72.2358138,17z/data=!3m1!4b1!4m6!3m5!1s0x8e666d7feba1142f:0xf6bf36dd8f94bb4f!8m2!3d7.7691361!4d-72.2358138!16s%2Fg%2F11pcv8glh1?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="contact-btn btn-ub">
                     <i class="ri-map-pin-2-line"></i>
-                    <div>
-                        Ubicación
-                        <small>Ver en el mapa</small>
-                    </div>
+                    <div>Ubicación<small>Ver en el mapa</small></div>
                 </a>
                 <a href="tel:+584247329670" class="contact-btn btn-tel">
                     <i class="ri-phone-line"></i>
-                    <div>
-                        Llamar
-                        <small>+58 0424-732 96 70</small>
-                    </div>
+                    <div>Llamar<small>+58 0424-732 96 70</small></div>
                 </a>
             </div>
         </div>
@@ -733,9 +729,9 @@
             </div>
 
             @if($vehiculo->observaciones)
-                <div class="products-box" style="background:#fffbeb;border-color:#fde68a;">
-                    <h6 style="color:#92400e;"><i class="ri-alert-line"></i> Observaciones</h6>
-                    <p style="margin:0;font-size:.88rem;color:#78350f;">{{ $vehiculo->observaciones }}</p>
+                <div class="products-box" style="background:#1a1408;border-color:#3d2e0a;">
+                    <h6 style="color:#fbbf24;"><i class="ri-alert-line"></i> Observaciones</h6>
+                    <p style="margin:0;font-size:.88rem;color:#fde68a;">{{ $vehiculo->observaciones }}</p>
                 </div>
             @endif
         </div>
