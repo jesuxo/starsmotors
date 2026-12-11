@@ -4,7 +4,29 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Mi Mantenimiento - {{ $mantenimiento->vehiculo->marca }} {{ $mantenimiento->vehiculo->modelo }}</title>
+        <title>  Mantenimiento de {{ $mantenimiento->vehiculo->marca }} {{ $mantenimiento->vehiculo->modelo }}</title>
+
+        <meta name="description" content="Mantenimiento de {{  $mantenimiento->vehiculo->marca }} {{  $mantenimiento->vehiculo->modelo }} placa {{  $mantenimiento->vehiculo->identificacion }} en Stars Motors.">
+        <!-- Open Graph / Facebook / WhatsApp -->
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Stars Motors">
+        <meta property="og:title" content="{{  $mantenimiento->vehiculo->marca }} {{  $mantenimiento->vehiculo->modelo }} · {{  $mantenimiento->vehiculo->identificacion }} | Stars Motors">
+        <meta property="og:description" content="Mantenimiento de {{  $mantenimiento->vehiculo->marca }} {{  $mantenimiento->vehiculo->modelo }} placa {{  $mantenimiento->vehiculo->identificacion }} en Stars Motors.">
+        <meta property="og:image" content="https://starsmotors.com.ve/img/starsblk.png">
+        <meta property="og:image:secure_url" content="https://starsmotors.com.ve/img/starsblk.png">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        <meta property="og:image:alt" content="Stars Motors">
+        <meta property="og:url" content="{{ url()->current() }}">
+        <meta property="og:locale" content="es_VE">
+
+        <!-- Twitter / X -->
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="{{  $mantenimiento->vehiculo->marca }} {{  $mantenimiento->vehiculo->modelo }} · {{  $mantenimiento->vehiculo->identificacion }} | Stars Motors">
+        <meta name="twitter:description" content="Mantenimiento de {{  $mantenimiento->vehiculo->marca }} {{  $mantenimiento->vehiculo->modelo }} placa {{  $mantenimiento->vehiculo->identificacion }} en Stars Motors.">
+        <meta name="twitter:image" content="https://starsmotors.com.ve/img/starsblk.png">
+
+
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
         <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
         <style>
