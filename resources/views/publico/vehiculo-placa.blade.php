@@ -879,9 +879,8 @@
 <footer class="footer">
     <div class="container">
         <div class="logo-footer">
-            <img src="https://starsmotors.com.ve/img/logopng.png" width="100%">
+            <img src="https://starsmotors.com.ve/img/logopng.png"  style="max-width: 125px;">
         </div>
-        <p style="margin:0;">Servicio automotriz de confianza</p>
         <div class="social">
             <a href="https://www.instagram.com/startmotors" target="_blank" title="Instagram"><i class="ri-instagram-line"></i></a>
             <a href="https://wa.me/584247329670" target="_blank" title="WhatsApp"><i class="ri-whatsapp-line"></i></a>
