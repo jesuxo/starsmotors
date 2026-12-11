@@ -583,6 +583,13 @@
             border-radius: 50%;
             display: grid; place-items: center;
         }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 10px;
+            margin-bottom: 14px;
+        }
     </style>
 </head>
 <body>
@@ -691,30 +698,37 @@
             <h3>Datos del vehículo</h3>
         </div>
         <div class="surface-body">
-            <div class="row">
-                <div class="info-cell col-xl-6 col-md-3">
+            <div class="info-grid">
+                <div class="info-cell">
                     <small>Marca</small>
                     <strong>{{ $vehiculo->marca }}</strong>
                 </div>
-                <div class="info-cell col-xl-6 col-md-3">
+                <div class="info-cell">
                     <small>Modelo</small>
                     <strong>{{ $vehiculo->modelo }}</strong>
                 </div>
-                <div class="info-cell col-xl-6 col-md-3">
+                <div class="info-cell">
                     <small>Año</small>
                     <strong>{{ $vehiculo->year ?? 'No registrado' }}</strong>
                 </div>
-                <div class="info-cell col-xl-6 col-md-3">
+                <div class="info-cell">
                     <small>Tipo</small>
                     <strong>{{ $vehiculo->tipo->tipo ?? 'N/A' }}</strong>
                 </div>
-                <div class="info-cell col-xl-6 col-md-3">
+                <div class="info-cell">
                     <small>Placa</small>
                     <strong>{{ $vehiculo->identificacion }}</strong>
                 </div>
-
+                <div class="info-cell">
+                    <small>Serial motor</small>
+                    <strong>{{ $vehiculo->serialmotor ?? '—' }}</strong>
+                </div>
+                <div class="info-cell">
+                    <small>Serial chasis</small>
+                    <strong>{{ $vehiculo->serialchasis ?? '—' }}</strong>
+                </div>
                 @if($cliente)
-                    <div class="info-cell col-xl-6 col-md-3">
+                    <div class="info-cell">
                         <small>Propietario</small>
                         <strong>{{ $cliente->descrip }}</strong>
                     </div>
