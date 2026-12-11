@@ -697,7 +697,7 @@
                     <div>Instagram<small>@startmotors</small></div>
                 </a>
                 <a href="https://www.tiktok.com/@starsmotors" class="contact-btn btn-tt">
-                    <i class="bi bi-tiktok"></i>
+                    <i class="bxl-tiktok"></i>
                     <div>TikTok<small>@starsmotors</small></div>
                 </a>
                 <a href="https://www.facebook.com/STARSMOTORSVE" class="contact-btn btn-web">
