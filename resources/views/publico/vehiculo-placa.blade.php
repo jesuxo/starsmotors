@@ -715,18 +715,7 @@
                     <small>Tipo</small>
                     <strong>{{ $vehiculo->tipo->tipo ?? 'N/A' }}</strong>
                 </div>
-                <div class="info-cell">
-                    <small>Placa</small>
-                    <strong>{{ $vehiculo->identificacion }}</strong>
-                </div>
-                <div class="info-cell">
-                    <small>Serial motor</small>
-                    <strong>{{ $vehiculo->serialmotor ?? '—' }}</strong>
-                </div>
-                <div class="info-cell">
-                    <small>Serial chasis</small>
-                    <strong>{{ $vehiculo->serialchasis ?? '—' }}</strong>
-                </div>
+
                 @if($cliente)
                     <div class="info-cell">
                         <small>Propietario</small>
