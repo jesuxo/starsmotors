@@ -290,7 +290,11 @@
         .btn-ub   { background: linear-gradient(135deg,#EA4335,#c5221f); }
         .btn-tel  { background: linear-gradient(135deg,var(--brand-2),var(--brand-3)); }
         .btn-web  { background: linear-gradient(135deg,var(--brand),#0a3556); }
-        .btn-mail { background: linear-gradient(135deg,#6c5ce7,#4834d4); }
+        .btn-tt {
+            background: linear-gradient(135deg, #010101, #161823);
+            border: 1px solid rgba(37,244,238,.35);
+        }
+        .btn-tt i { color: #25F4EE; }
 
         /* Mantenimientos timeline */
         .mant-item {
@@ -694,7 +698,7 @@
                     <i class="ri-instagram-line"></i>
                     <div>Instagram<small>@startmotors</small></div>
                 </a>
-                <a href="https://www.tiktok.com/@starsmotors" class="contact-btn btn-tel">
+                <a href="https://www.tiktok.com/@starsmotors" class="contact-btn btn-tt">
                     <i class="bi bi-tiktok"></i>
                     <div>TikTok<small>@starsmotors</small></div>
                 </a>
