@@ -10,8 +10,8 @@
     <meta property="og:site_name" content="Stars Motors">
     <meta property="og:title" content="{{ $vehiculo->marca }} {{ $vehiculo->modelo }} · {{ $vehiculo->identificacion }} | Stars Motors">
     <meta property="og:description" content="Historial de mantenimiento de {{ $vehiculo->marca }} {{ $vehiculo->modelo }} placa {{ $vehiculo->identificacion }} en Stars Motors.">
-    <meta property="og:image" content="https://starsmotors.com.ve/img/logopng.png">
-    <meta property="og:image:secure_url" content="https://starsmotors.com.ve/img/logopng.png">
+    <meta property="og:image" content="https://starsmotors.com.ve/img/starsblk.png">
+    <meta property="og:image:secure_url" content="https://starsmotors.com.ve/img/starsblk.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Stars Motors">
@@ -22,7 +22,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{{ $vehiculo->marca }} {{ $vehiculo->modelo }} · {{ $vehiculo->identificacion }} | Stars Motors">
     <meta name="twitter:description" content="Historial de mantenimiento de {{ $vehiculo->marca }} {{ $vehiculo->modelo }} placa {{ $vehiculo->identificacion }} en Stars Motors.">
-    <meta name="twitter:image" content="https://starsmotors.com.ve/img/logopng.png">
+    <meta name="twitter:image" content="https://starsmotors.com.ve/img/starsblk.png">
 
     <meta name="theme-color" content="#000000">
 
