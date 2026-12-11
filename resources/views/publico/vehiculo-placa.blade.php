@@ -691,37 +691,30 @@
             <h3>Datos del vehículo</h3>
         </div>
         <div class="surface-body">
-            <div class="info-grid">
-                <div class="info-cell">
+            <div class="row">
+                <div class="col-xl-6 col-md-3">
                     <small>Marca</small>
                     <strong>{{ $vehiculo->marca }}</strong>
                 </div>
-                <div class="info-cell">
+                <div class="col-xl-6 col-md-3">
                     <small>Modelo</small>
                     <strong>{{ $vehiculo->modelo }}</strong>
                 </div>
-                <div class="info-cell">
+                <div class="col-xl-6 col-md-3">
                     <small>Año</small>
                     <strong>{{ $vehiculo->year ?? 'No registrado' }}</strong>
                 </div>
-                <div class="info-cell">
+                <div class="col-xl-6 col-md-3">
                     <small>Tipo</small>
                     <strong>{{ $vehiculo->tipo->tipo ?? 'N/A' }}</strong>
                 </div>
-                <div class="info-cell">
+                <div class="col-xl-6 col-md-3">
                     <small>Placa</small>
                     <strong>{{ $vehiculo->identificacion }}</strong>
                 </div>
-                <div class="info-cell">
-                    <small>Serial motor</small>
-                    <strong>{{ $vehiculo->serialmotor ?? '—' }}</strong>
-                </div>
-                <div class="info-cell">
-                    <small>Serial chasis</small>
-                    <strong>{{ $vehiculo->serialchasis ?? '—' }}</strong>
-                </div>
+
                 @if($cliente)
-                    <div class="info-cell">
+                    <div class="col-xl-6 col-md-3">
                         <small>Propietario</small>
                         <strong>{{ $cliente->descrip }}</strong>
                     </div>
