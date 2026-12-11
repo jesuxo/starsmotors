@@ -692,23 +692,23 @@
         </div>
         <div class="surface-body">
             <div class="row">
-                <div class="col-xl-6 col-md-3">
+                <div class="info-cell col-xl-6 col-md-3">
                     <small>Marca</small>
                     <strong>{{ $vehiculo->marca }}</strong>
                 </div>
-                <div class="col-xl-6 col-md-3">
+                <div class="info-cell col-xl-6 col-md-3">
                     <small>Modelo</small>
                     <strong>{{ $vehiculo->modelo }}</strong>
                 </div>
-                <div class="col-xl-6 col-md-3">
+                <div class="info-cell col-xl-6 col-md-3">
                     <small>Año</small>
                     <strong>{{ $vehiculo->year ?? 'No registrado' }}</strong>
                 </div>
-                <div class="col-xl-6 col-md-3">
+                <div class="info-cell col-xl-6 col-md-3">
                     <small>Tipo</small>
                     <strong>{{ $vehiculo->tipo->tipo ?? 'N/A' }}</strong>
                 </div>
-                <div class="col-xl-6 col-md-3">
+                <div class="info-cell col-xl-6 col-md-3">
                     <small>Placa</small>
                     <strong>{{ $vehiculo->identificacion }}</strong>
                 </div>
