@@ -291,10 +291,8 @@
         .btn-tel  { background: linear-gradient(135deg,var(--brand-2),var(--brand-3)); }
         .btn-web  { background: linear-gradient(135deg,var(--brand),#0a3556); }
         .btn-tt {
-            background: linear-gradient(135deg, #010101, #161823);
-            border: 1px solid rgba(37,244,238,.35);
+            background: linear-gradient(135deg, #000000 0%, #000000 40%, #25F4EE 75%, #FE2C55 100%);
         }
-        .btn-tt i { color: #25F4EE; }
 
         /* Mantenimientos timeline */
         .mant-item {
