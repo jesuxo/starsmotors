@@ -711,9 +711,9 @@
                     <i class="ri-whatsapp-line"></i>
                     <div>WhatsApp<small>Respuesta inmediata</small></div>
                 </a>
-                <a href="https://www.instagram.com/startmotors" target="_blank" class="contact-btn btn-ig">
+                <a href="https://www.instagram.com/starsmotorsve" target="_blank" class="contact-btn btn-ig">
                     <i class="ri-instagram-line"></i>
-                    <div>Instagram<small>@startmotors</small></div>
+                    <div>Instagram<small>@starsmotorsve</small></div>
                 </a>
                 <a href="https://www.tiktok.com/@starsmotors" class="contact-btn btn-tt">
                     <i class="ri-tiktok-line"></i>
@@ -922,7 +922,7 @@
             <img src="https://starsmotors.com.ve/img/logopng.png"  style="max-width: 125px;">
         </div>
         <div class="social">
-            <a href="https://www.instagram.com/startmotors" target="_blank" title="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="https://www.instagram.com/starsmotorsve" target="_blank" title="Instagram"><i class="ri-instagram-line"></i></a>
             <a href="https://wa.me/584247329670" target="_blank" title="WhatsApp"><i class="ri-whatsapp-line"></i></a>
             <a href="https://starsmotors.com.ve/" target="_blank" title="Web"><i class="ri-global-line"></i></a>
         </div>
